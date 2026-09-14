@@ -1,0 +1,4 @@
+__pycache__/
+*.pyc
+.env
+yolo11n.pt
