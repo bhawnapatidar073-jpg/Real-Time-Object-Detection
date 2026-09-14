@@ -1,0 +1,32 @@
+# Real-Time Object Detection 🚀
+
+A real-time object detection project built using **Python, OpenCV, and YOLO**.  
+The system uses a webcam to detect and identify objects in real time.
+
+## 📌 Features
+
+- 🎥 Real-time webcam detection
+- 🤖 YOLO-based object detection
+- 👁️ Detects multiple objects
+- 🖼️ Displays detected objects with bounding boxes
+- ⚡ Fast and real-time processing
+- 🐍 Built using Python
+
+## 🛠️ Technologies Used
+
+- Python
+- OpenCV
+- YOLO
+- Ultralytics
+- Computer Vision
+
+## 📂 Project Structure
+
+```text
+Real-Time-Object-Detection/
+│
+├── main.py
+├── yolo11n.pt
+├── requirements.txt
+├── README.md
+└── .gitignore
